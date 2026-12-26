@@ -1,0 +1,13 @@
+﻿ACME CLOUD SOLUTIONS - REMOTE WORK & AI USAGE POLICY (2026)
+
+1. Remote Work Eligibility
+- Full-time employees who have completed 90 days of onboarding are eligible for hybrid work (up to 3 remote days per week).
+- Core collaboration hours are 10:00 AM to 3:00 PM IST.
+
+2. Hardware & Home Office Stipend
+- All full-time staff receive a one-time INR 25,000 home office setup allowance.
+- Company laptops must have disk encryption enabled and connect via corporate VPN when accessing internal environments.
+
+3. Generative AI Usage Guidelines
+- Employees may use approved Microsoft Foundry and Copilot tools for drafting and code assistance.
+- Customer PII, production API keys, and unredacted financial records must never be pasted into unapproved public AI tools.
